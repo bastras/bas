@@ -18,6 +18,7 @@ python3 sku_checker.py --products samples/products_sample.csv --options samples/
 
 - 콘솔에 요약이 찍히고, `report.html`이 만들어집니다.
 - 미리 만들어 둔 결과를 바로 보려면 **[samples/report_sample.html](samples/report_sample.html)** 을 열어 보세요.
+  (GitHub 화면에서는 HTML이 소스로 보입니다. 파일을 내려받아 브라우저로 열면 리포트가 그대로 보입니다.)
 - 요구 사항: Python 3.8 이상. `pip install` 없음.
 
 실행 결과(샘플):
